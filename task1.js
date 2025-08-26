@@ -1,0 +1,7 @@
+const data=require("fs")
+data.writeFileSync("hello.txt","hello node.js")
+const readData=data.readFileSync("hello.txt","utf-8")
+console.log(readData)
+data.appendFileSync("hello.txt","Practice makes perfect")
+const newReadData=data.readFileSync("hello.txt","utf-8")
+console.log(newReadData)
